@@ -1,0 +1,14 @@
+# Keep private runtime data outside the kit. These exclusions are a fallback.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+secrets/
+credentials/
+memory/
+state/
+.local/
+.DS_Store
+Thumbs.db
