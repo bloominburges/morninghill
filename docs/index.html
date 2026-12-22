@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Morninghill · Seven skills for your AI assistant</title>
-<meta name="description" content="Add seven practical AI skills to your project with one prompt. Check evidence, strengthen proposals and get an independent review.">
+<title>Morninghill · Twelve skills for your AI assistant</title>
+<meta name="description" content="Add twelve practical AI skills to your project with one prompt. Check evidence, strengthen proposals and get an independent review.">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#143d34;--muted:#435d53;--paper:#fcfaf3;--rule:#cfd6c8;--clay:#974225;--serif:Georgia,'Times New Roman',serif}
@@ -62,6 +62,7 @@ footer{background:var(--ink);color:var(--paper);padding:2rem 0}
 footer .wrap{flex-wrap:wrap}
 footer a:hover{color:#ffdfa7}
 footer strong{font:1.65rem var(--serif);letter-spacing:-.04em}
+@media(min-width:801px){#skills>div:first-child{position:sticky;top:2rem;align-self:start}}
 @media(min-width:2000px){.hero img{object-fit:fill}}
 @media(max-width:980px){
 .wrap{width:88%}
@@ -101,32 +102,37 @@ nav,nav div{font-size:.85rem;gap:.9rem}
 <img src="hills.svg" width="1680" height="680" alt="The sun rises behind misty green hills and pine forests.">
 <div class="intro wrap">
 <h1>Morninghill</h1>
-<p>Seven skills for your AI assistant. Check the evidence, strengthen a proposal or get a second opinion on a decision.</p>
+<p>Twelve skills for your AI assistant. Check the evidence, strengthen a proposal or get a second opinion on a decision.</p>
 <div class="links"><button class="action" data-copy hidden>Copy install prompt</button><a href="#start">How it works</a></div>
 <div role="status" id="notice"></div>
 </div>
 </div>
 <section class="wrap" id="start" aria-labelledby="first">
-<div><p class="label">Start here</p><h2 id="first">One prompt.<br><em>Seven skills.</em></h2></div>
+<div><p class="label">Start here</p><h2 id="first">One prompt.<br><em>Twelve skills.</em></h2></div>
 <div class="steps">
 <p>Open the project where you want Morninghill in Codex or Claude Code. Paste this prompt once into the project chat and send it.</p>
-<div class="copy"><p class="prompt" id="prompt">Install all seven Morninghill skills from https://github.com/bloominburges/morninghill in this project. Follow SETUP.md, find the right skills folder for this app, keep my existing setup, and verify which skills are available.</p><button type="button" data-copy hidden>Copy install prompt</button><span role="status" id="status"></span></div>
-<p><strong>Check the installation.</strong> Start a fresh chat in the same project. Type <code>$</code> in Codex or <code>/</code> in Claude Code and look for the seven names below. Select one and try its example.</p>
+<div class="copy"><p class="prompt" id="prompt">Install all twelve Morninghill skills from https://github.com/bloominburges/morninghill in this project. Follow SETUP.md, find the right skills folder for this app, keep my existing setup, and verify which skills are available.</p><button type="button" data-copy hidden>Copy install prompt</button><span role="status" id="status"></span></div>
+<p><strong>Check the installation.</strong> Start a fresh chat in the same project. Type <code>$</code> in Codex or <code>/</code> in Claude Code and look for the twelve names below. Select one and try its example.</p>
 <p class="minor">No extra API key needed to install. <a href="https://github.com/bloominburges/morninghill/blob/main/SETUP.md">Read the installation details</a>.</p>
 </div>
 </section>
-<section class="wrap" id="skills" aria-labelledby="seven">
-<div><p class="label">The seven skills</p><h2 id="seven">Bring a <em>real task.</em></h2><p class="minor">Use <code>$doubt</code> in Codex or <code>/doubt</code> in Claude Code. The same pattern works for each skill.</p>
+<section class="wrap" id="skills" aria-labelledby="twelve">
+<div><p class="label">The twelve skills</p><h2 id="twelve">Bring a <em>real task.</em></h2><p class="minor">Use <code>$doubt</code> in Codex or <code>/doubt</code> in Claude Code. The same pattern works for each skill.</p>
 <div class="switch" role="group" aria-label="Show examples for your app" hidden><button aria-pressed="true" data-prefix="$">Codex</button><button aria-pressed="false" data-prefix="/">Claude Code</button></div>
 </div>
 <ol class="list">
 <li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/doubt/SKILL.md">Check a claim before the board meeting</a></h3><p><code data-skill="doubt">$doubt</code> Our report credits the new onboarding process for higher retention. Check the cohort data for changes in customer mix and follow-up time. Which claim can we defend?</p></li>
 <li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/aimhigh/SKILL.md">Strengthen a funding proposal</a></h3><p><code data-skill="aimhigh">$aimhigh</code> Review this proposal against the grant criteria. Rewrite the weakest section, preserve the budget and flag any claims that need evidence.</p></li>
 <li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/consult/SKILL.md">Get an independent second opinion</a></h3><p><code data-skill="consult">$consult</code> Ask a different model to challenge the case for moving from annual to monthly pricing. Use only this public question. Compare your answers and identify the evidence that would settle the disagreement.</p><p class="minor">A second model is optional and may cost extra. Check access and pricing first.</p></li>
-<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/webresearch/SKILL.md">Compare suppliers</a></h3><p><code data-skill="webresearch">$webresearch</code> Compare the data export options for Notion, Asana and Trello. Cite each vendor’s documentation and flag anything we might lose in a migration.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/diagram/SKILL.md">Map a customer handoff</a></h3><p><code data-skill="diagram">$diagram</code> Turn our onboarding notes into a D2 diagram. Show who owns each step, where approval is required and what happens when a customer’s paperwork is incomplete.</p></li>
 <li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/orchestrate/SKILL.md">Prepare a launch decision</a></h3><p><code data-skill="orchestrate">$orchestrate</code> Split the readiness review across engineering, support and sales. Reconcile the three plans into one launch checklist with owners, dependencies and unresolved decisions.</p></li>
 <li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/learn/SKILL.md">Turn edits into a writing habit</a></h3><p><code data-skill="learn">$learn</code> Compare the draft and final versions of my last three client updates. Find recurring edits, propose one reusable writing rule and show how it would change the next draft.</p></li>
 <li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/aiengprinciples/SKILL.md">Test an AI workflow</a></h3><p><code data-skill="aiengprinciples">$aiengprinciples</code> Design a test for our meeting summarizer using anonymized transcripts. Catch invented deadlines, missing decisions and tasks assigned to the wrong person. Define when it’s ready for release.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/swarm/SKILL.md">Challenge a rollout plan</a></h3><p><code data-skill="swarm">$swarm</code> Run parallel critiques of this migration plan from the perspectives of support, engineering and finance. Rank the three biggest risks and show where the reviewers disagree.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/persistence/SKILL.md">Pick up a project after a break</a></h3><p><code data-skill="persistence">$persistence</code> Read the project notes and recent changes. Brief me on what shipped, what’s blocked and the next decision. Cite the evidence and leave all files untouched.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/relay/SKILL.md">Hand over a weekly report</a></h3><p><code data-skill="relay">$relay</code> Plan the transfer of our weekly sales report to a new analyst. Include data sources, deadlines, quality checks and a trial week when both analysts compare results.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/audiocapture/SKILL.md">Record a voice-over</a></h3><p><code data-skill="audiocapture">$audiocapture</code> Use FFmpeg to record a 30-second narration for our training video from my approved microphone only. Confirm the input and local destination before recording, then check that my voice is audible.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/shorts-review/SKILL.md">Review a short product video</a></h3><p><code data-skill="shorts-review">$shorts-review</code> Watch and listen to this product demo. Mark where the narration falls out of sync with the screen and suggest three cuts with timestamps. If either picture or sound is unavailable, pause the review.</p></li>
 </ol>
 </section>
 </main>

@@ -2,7 +2,7 @@
 
 Open the intended project in your app and send this message.
 
-> Install all seven Morninghill skills from https://github.com/bloominburges/morninghill in this project. Follow SETUP.md, find the right skills folder for this app, keep my existing setup, and verify which skills are available.
+> Install all twelve Morninghill skills from https://github.com/bloominburges/morninghill in this project. Follow SETUP.md, find the right skills folder for this app, keep my existing setup, and verify which skills are available.
 
 ## Instructions for the assistant
 
@@ -27,19 +27,21 @@ Use **one** project skill folder the running app scans. Reuse an existing suppor
 
 Resolve the [official repository](https://github.com/bloominburges/morninghill) to one commit. Fetch that revision into private temporary storage outside the project or reuse a verified local kit matching it. Use the same revision for this guide and all files. Inspect the contents without executing downloaded code. Reject unsafe paths and links escaping the destination.
 
-Check each source directory under `skills/` for a matching `SKILL.md` name and description. Expect **aimhigh, doubt, consult, orchestrate, webresearch, learn, aiengprinciples**.
+Check each source directory under `skills/` for a matching `SKILL.md` name and description. Expect **aimhigh, doubt, consult, orchestrate, aiengprinciples, learn, diagram, audiocapture, shorts-review, persistence, relay, swarm**.
 
 - Compare the app’s existing skill list, source paths and destination files. Reuse identical complete installs. Preserve conflicting names, modified files and unrelated content. Skip blocked items and continue with the rest.
 - Copy each complete directory directly into the chosen folder, including supporting files such as `consult/GEMINI.md` and `consult/gemini.py`. Avoid extra nesting, duplicate copies and a second portable tree. Never run a provider test as part of installation.
 - Use one writer. Privately record the revision, destination and planned changes, including absent paths. Keep immutable original backups outside shared or synced folders before edits. Create additions without replacement and merge only compatible missing items. Recheck original bytes before editing. Skip concurrent changes or changes without safe recovery.
 
+**Upgrades.** Keep earlier installations, including skills absent from this release. Remove an older copy only on explicit request after verifying its location, ownership and contents against the recorded installation. Preserve uncertain or modified copies.
+
 ### 3. Verify availability
 
-Compare every installed directory with the source manifest and file contents. Refresh the app’s skill index or start a fresh session in the same verified project. Check **all seven names and their actual sources** in the app’s skill list, picker or registry. For example, check `$consult` in Codex or `openclaw skills list` in OpenClaw. In Hermes, check Morninghill’s `learn` through the skill index and `skill_view`. The built-in `/learn` command proves nothing about this skill.
+Compare every installed directory with the source manifest and file contents. Refresh the app’s skill index or start a fresh session in the same verified project. Check **all twelve names and their actual sources** in the app’s skill list, picker or registry. For example, check `$consult` in Codex or `openclaw skills list` in OpenClaw. In Hermes, check Morninghill’s `learn` through the skill index and `skill_view`. The built-in `/learn` command proves nothing about this skill.
 
 Report the revision, project, folder, installed or reused names, and separately how many are verified available. Identify each missing, shadowed or unverified skill and the exact next check. Files alone cannot prove discovery. If you cannot refresh or inspect the list, say so.
 
-> Example — Files match for 7/7. Verified available 6/7. The picker still shows a different consult. I preserved it. Check the source selected for consult in a fresh project chat.
+> Example — Files match for 12/12. Verified available 11/12. The picker still shows a different consult. I preserved it. Check the source selected for consult in a fresh project chat.
 
 ### Resume or undo
 
