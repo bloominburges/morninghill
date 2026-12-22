@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Morninghill · Seven guides for your AI assistant</title>
-<meta name="description" content="Bring a real task to the assistant you already use. Try Morninghill with one file, or add seven practical skills to your project.">
+<title>Morninghill · Seven skills for your AI assistant</title>
+<meta name="description" content="Add seven practical AI skills to your project with one prompt. Check evidence, strengthen proposals and get an independent review.">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#143d34;--muted:#435d53;--paper:#fcfaf3;--rule:#cfd6c8;--clay:#974225;--serif:Georgia,'Times New Roman',serif}
@@ -23,7 +23,7 @@ nav a:hover{text-decoration:underline}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% bottom;z-index:-1}
 .intro{min-height:clamp(31rem,40.47vw,53rem);padding:clamp(3.2rem,5.5vw,7rem) 0 10rem}
 h1,h2,h3,p{margin:0}
-h1,h2,h3,.prompt,.example{font-family:var(--serif);font-weight:400;line-height:1.08}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08}
 h1{font-size:clamp(4.8rem,8.1vw,9rem);letter-spacing:-.065em;margin-left:-.047em}
 .intro p{max-width:24em;margin:1.2rem 0 1.65rem;font-size:clamp(1.08rem,1.39vw,1.36rem);line-height:1.5}
 .links{justify-content:flex-start;flex-wrap:wrap;font-size:.96rem;font-weight:600;gap:1.5rem}
@@ -39,11 +39,16 @@ p{color:var(--muted)}
 .steps{max-width:40rem}
 .steps a,.minor a{color:var(--ink);font-weight:600}
 .copy{background:#eef1e7;padding:1.25rem 1.4rem;border-radius:10px;margin:1.5rem 0 1rem;flex-wrap:wrap;gap:.9rem}
-.prompt{font-size:clamp(1.48rem,2.2vw,2rem);letter-spacing:-.03em;color:var(--ink)}
+.prompt{color:var(--ink);font-size:1.03rem;overflow-wrap:anywhere;min-width:0}
+code{color:#754124;font-size:.97em;overflow-wrap:anywhere}
+.switch{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:1.4rem}
+.switch button[aria-pressed=false]{background:transparent;color:var(--ink);border-color:#abb8ad}
+.switch button[aria-pressed=false]:hover{background:#e8f0de}
+.steps,.list{min-width:0}
+#notice{font-size:.94rem;font-weight:600;max-width:22rem;margin:.6rem 0 0;color:var(--ink)}
 button{padding:.65rem 1rem;min-height:44px;font-size:.9rem}
 [hidden]{display:none!important}
 .minor{font-size:.93rem;margin-top:1rem}
-.example{font-size:1.42rem;line-height:1.42;color:var(--ink);margin:1.35rem 0 0}
 .list{padding:0;margin:0;list-style:none;counter-reset:guides}
 .list li{counter-increment:guides;position:relative;padding:1.4rem 0 1.4rem 3rem;border-bottom:1px solid var(--rule)}
 .list li:first-child{padding-top:0}
@@ -87,7 +92,7 @@ nav,nav div{font-size:.85rem;gap:.9rem}
 <nav class="wrap" aria-label="Main">
 <a class="logo" href="#home" aria-label="Morninghill home">
 <svg viewBox="0 0 60 40" aria-hidden="true"><circle fill="#e5954b" cx="33" cy="15" r="12"/><path fill="#497561" d="M1 29Q13 8 32 23Q49 11 59 29Z"/><path fill="#153e36" d="M0 35Q13 17 32 28Q45 17 60 35Z"/></svg>
-<span>AI field guides</span></a>
+<span>AI skills</span></a>
 <div><a href="#start">Start here</a><a href="#skills">Skills</a><a href="https://github.com/bloominburges/morninghill">GitHub ↗</a></div>
 </nav>
 </header>
@@ -96,53 +101,64 @@ nav,nav div{font-size:.85rem;gap:.9rem}
 <img src="hills.svg" width="1680" height="680" alt="The sun rises behind misty green hills and pine forests.">
 <div class="intro wrap">
 <h1>Morninghill</h1>
-<p>Seven practical guides for the AI assistant you already use. Check a claim, polish a draft or get a second opinion.</p>
-<div class="links"><a class="action" href="#start">Try one file <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a><a href="https://github.com/bloominburges/morninghill/archive/refs/heads/main.zip">Download ZIP</a></div>
+<p>Seven skills for your AI assistant. Check the evidence, strengthen a proposal or get a second opinion on a decision.</p>
+<div class="links"><button class="action" data-copy hidden>Copy install prompt</button><a href="#start">How it works</a></div>
+<div role="status" id="notice"></div>
 </div>
 </div>
 <section class="wrap" id="start" aria-labelledby="first">
-<div><p class="label">Start here</p><h2 id="first">One file.<br><em>One message.</em></h2></div>
+<div><p class="label">Start here</p><h2 id="first">One prompt.<br><em>Seven skills.</em></h2></div>
 <div class="steps">
-<p><a href="https://raw.githubusercontent.com/bloominburges/morninghill/main/SETUP.md" target="_blank" rel="noopener noreferrer">Open SETUP.md ↗</a> and save it. Attach it to a chat with your assistant, or paste the file’s text into the chat. Then send this message.</p>
-<div class="copy"><p class="prompt" id="prompt">Help me get started.</p><button type="button" id="copy" hidden>Copy message</button></div>
-<p role="status" id="status"></p>
-<p>Have a task in mind? Add it to the same message.</p>
-<p class="example">“Write a family text. Supper moved from five to six, same hall. We need chairs. I’d rather get texts than calls.”</p>
-<p class="minor">No installation or API key needed. Already working in a project? <a href="https://github.com/bloominburges/morninghill/blob/main/SETUP.md">Read the setup guide</a>.</p>
+<p>Open the project where you want Morninghill in Codex or Claude Code. Paste this prompt once into the project chat and send it.</p>
+<div class="copy"><p class="prompt" id="prompt">Install all seven Morninghill skills from https://github.com/bloominburges/morninghill in this project. Follow SETUP.md, find the right skills folder for this app, keep my existing setup, and verify which skills are available.</p><button type="button" data-copy hidden>Copy install prompt</button><span role="status" id="status"></span></div>
+<p><strong>Check the installation.</strong> Start a fresh chat in the same project. Type <code>$</code> in Codex or <code>/</code> in Claude Code and look for the seven names below. Select one and try its example.</p>
+<p class="minor">No extra API key needed to install. <a href="https://github.com/bloominburges/morninghill/blob/main/SETUP.md">Read the installation details</a>.</p>
 </div>
 </section>
 <section class="wrap" id="skills" aria-labelledby="seven">
-<div><p class="label">The seven skills</p><h2 id="seven">What’s on <em>your mind?</em></h2><p class="minor">Open a guide and share its text with your assistant. Try the example or bring your own question.</p></div>
+<div><p class="label">The seven skills</p><h2 id="seven">Bring a <em>real task.</em></h2><p class="minor">Use <code>$doubt</code> in Codex or <code>/doubt</code> in Claude Code. The same pattern works for each skill.</p>
+<div class="switch" role="group" aria-label="Show examples for your app" hidden><button aria-pressed="true" data-prefix="$">Codex</button><button aria-pressed="false" data-prefix="/">Claude Code</button></div>
+</div>
 <ol class="list">
-<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/doubt/SKILL.md">Check a claim</a></h3><p>“Our club started with 80 members, gained 15 and lost 5. Check our reported total of 95.”</p></li>
-<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/aimhigh/SKILL.md">Improve a draft</a></h3><p>“Make this invitation warmer and easier to answer. ‘Meeting Friday. Come if you can.’”</p></li>
-<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/consult/SKILL.md">Get a second opinion</a></h3><p>“What might we be missing in our plan for a rain-or-shine picnic?”</p><p class="minor">Optional. For an independent view, ask a different model in a fresh chat. Share only the public question.</p></li>
-<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/webresearch/SKILL.md">Find the evidence</a></h3><p>“Which museums in Boston are free on Fridays? Check each museum’s own site and link to its hours.”</p></li>
-<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/orchestrate/SKILL.md">Divide the work</a></h3><p>“We have four volunteers and two weeks to put on a book sale. Who should do what first?”</p></li>
-<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/learn/SKILL.md">Keep a useful habit</a></h3><p>“I always move the deadline to the top of my emails. Help me turn that into a reusable instruction.”</p></li>
-<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/aiengprinciples/SKILL.md">Build a better AI tool</a></h3><p>“How could I test whether my meeting summarizer invents deadlines?”</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/doubt/SKILL.md">Check a claim before the board meeting</a></h3><p><code data-skill="doubt">$doubt</code> Our report credits the new onboarding process for higher retention. Check the cohort data for changes in customer mix and follow-up time. Which claim can we defend?</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/aimhigh/SKILL.md">Strengthen a funding proposal</a></h3><p><code data-skill="aimhigh">$aimhigh</code> Review this proposal against the grant criteria. Rewrite the weakest section, preserve the budget and flag any claims that need evidence.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/consult/SKILL.md">Get an independent second opinion</a></h3><p><code data-skill="consult">$consult</code> Ask a different model to challenge the case for moving from annual to monthly pricing. Use only this public question. Compare your answers and identify the evidence that would settle the disagreement.</p><p class="minor">A second model is optional and may cost extra. Check access and pricing first.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/webresearch/SKILL.md">Compare suppliers</a></h3><p><code data-skill="webresearch">$webresearch</code> Compare the data export options for Notion, Asana and Trello. Cite each vendor’s documentation and flag anything we might lose in a migration.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/orchestrate/SKILL.md">Prepare a launch decision</a></h3><p><code data-skill="orchestrate">$orchestrate</code> Split the readiness review across engineering, support and sales. Reconcile the three plans into one launch checklist with owners, dependencies and unresolved decisions.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/learn/SKILL.md">Turn edits into a writing habit</a></h3><p><code data-skill="learn">$learn</code> Compare the draft and final versions of my last three client updates. Find recurring edits, propose one reusable writing rule and show how it would change the next draft.</p></li>
+<li><h3><a href="https://github.com/bloominburges/morninghill/blob/main/skills/aiengprinciples/SKILL.md">Test an AI workflow</a></h3><p><code data-skill="aiengprinciples">$aiengprinciples</code> Design a test for our meeting summarizer using anonymized transcripts. Catch invented deadlines, missing decisions and tasks assigned to the wrong person. Define when it’s ready for release.</p></li>
 </ol>
 </section>
 </main>
 <footer><div class="wrap"><strong>Morninghill</strong><div class="links"><a href="https://github.com/bloominburges/morninghill/blob/main/TOOLS.md">Optional tools</a><a href="#home">Back to top ↑</a></div></div></footer>
 <script>
-const btn = document.getElementById('copy');
 const promptText = document.getElementById('prompt');
-const feedback = document.getElementById('status');
-btn.hidden = false;
-btn.addEventListener('click', async () => {
-  try {
-    await navigator.clipboard.writeText(promptText.textContent);
-    feedback.textContent = 'Copied. Paste it into your chat.';
-  } catch {
-    const range = document.createRange();
-    range.selectNodeContents(promptText);
-    const selection = window.getSelection();
-    selection.removeAllRanges();
-    selection.addRange(range);
-    feedback.textContent = 'Select and copy the message above with your device’s Copy command.';
-  }
+document.querySelectorAll('[data-copy]').forEach(btn => {
+  btn.hidden = false;
+  btn.addEventListener('click', async () => {
+    const feedback = btn.closest('.intro') ? document.getElementById('notice') : document.getElementById('status');
+    try {
+      await navigator.clipboard.writeText(promptText.textContent);
+      feedback.textContent = 'Copied. Paste once into your project chat.';
+    } catch {
+      promptText.scrollIntoView({block:'center'});
+      const range = document.createRange();
+      range.selectNodeContents(promptText);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      document.getElementById('status').textContent = 'Use your device’s Copy command on the selected prompt.';
+    }
+  });
 });
+const controls = document.querySelectorAll('[data-prefix]');
+document.querySelector('.switch').hidden = false;
+controls.forEach(button => button.addEventListener('click', () => {
+  controls.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  document.querySelectorAll('[data-skill]').forEach(code => {
+    code.textContent = button.dataset.prefix + code.dataset.skill;
+  });
+}));
 </script>
 </body>
 </html>

@@ -1,77 +1,54 @@
-# Get started with Morninghill
+# Install Morninghill
 
-Attach this file to your usual assistant and say **“Help me get started.”** Add a task if you have one. No new account, key or folder needed. Attaching the guide alone changes nothing. If the app can’t read it, paste the section you need.
+Open the intended project in your app and send this message.
 
-Already know what you want? Try **“Save this preference here”**, **“Install Morninghill in this project”** or **“Show options.”** You can skip, pause or stop at any time.
+> Install all seven Morninghill skills from https://github.com/bloominburges/morninghill in this project. Follow SETUP.md, find the right skills folder for this app, keep my existing setup, and verify which skills are available.
 
-## For the assistant
+## Instructions for the assistant
 
-Help with the actual task first. Draft in chat and leave sending to the user. If asked what this is, explain and offer to start. With no task, give this quick example.
+Handle the download, placement and checks yourself. The request covers reversible project-local skill installation. Leave preferences, account access, trust, global settings and unrelated files alone. Honor any request for a preview. Otherwise proceed without asking again.
 
-> Suppose your club started with 80 members, gained 15 and lost 5, then reported 95. I’d flag a gap before you send the update.
->
-> 80 + 15 − 5 = 90. Were there five more additions, or does a figure need correcting?
->
-> What would you like help with? Try pasting a draft message.
+### 1. Find the active project and its skill folder
 
-After a real task, offer at most one useful next step. If a preference emerged, offer to save it in a verified writable project or give a line to copy into future chats. Otherwise stay in chat. Respect earlier declines. Show only relevant guidance, in plain language.
+Check the selected app, profile, project ID when available and resolved root against the live session. A working directory alone doesn’t establish the destination. Resolve ambiguity before writing. If the app lacks local file access or project skill support, explain the exact blocker and report installation as unverified.
 
-When the user first chooses saving, installation or tools, explain these four levels once. Keep existing limits.
+Use **one** project skill folder the running app scans. Reuse an existing supported location. Otherwise create the appropriate folder below if missing. Check the installed version’s discovery rules before choosing an alternative.
 
-1. Read material the user has allowed.
-2. Use recurring tools within agreed data, frequency and cost limits.
-3. Confirm exact messages, purchases and publications before acting.
-4. Leave master passwords, recovery and administrator actions to the owner.
-
-These are working agreements. Apps and providers enforce access and spending limits.
-
-## Give recurring work a home
-
-Reuse the chosen project. If several chats will need the same habits and there’s no project yet, suggest one local folder called `Assistant` in a location the user controls. A one-off chat can stay where it is. Don’t assume its working folder will persist or carry instructions into another chat.
-
-**For the full kit**, [download the ZIP](https://github.com/bloominburges/morninghill/archive/refs/heads/main.zip) and unpack it separately. Review it before opening it as a project. If you open the unpacked folder itself as a fresh project, the kit files are already there. Skip reinstalling them and check for the native Codex copy below. For an existing project, point the app to the unpacked folder containing `AGENTS.md` and `skills/` and say “Install from that folder into this project.” If only this guide is available, keep helping in chat and name any missing files needed for installation.
-
-**Before writing**, verify the source and the selected destination independently. Match the app, profile, session, actual project root and stable project ID when available. The current directory alone is insufficient. On uncertainty or mismatch, leave that destination untouched and resolve the location first.
-
-| App | Where to check |
+| App | Project location |
 | --- | --- |
-| [Codex desktop](https://learn.chatgpt.com/docs/projects) | Check the local project’s primary folder. Secondary folders don’t drive automatic discovery. In each directory, `AGENTS.override.md` takes priority over `AGENTS.md`. Closer rules take precedence. |
-| [Claude Code](https://code.claude.com/docs/en/memory) | Launch in the intended folder. Check `/memory`. Use the kit’s `CLAUDE.md` import only if needed and compatible. |
-| [OpenClaw](https://docs.openclaw.ai/concepts/agent-workspace) | Check the selected agent’s registered workspace, including `AGENTS.md`, `SOUL.md` and `skills/`. Opening a folder alone may leave the usual workspace active. |
-| [Hermes](https://hermesagent.com/docs/user-guide/features/context-files) | Check the selected profile and folder. Adding `AGENTS.md` can displace `CLAUDE.md`. Read local `SOUL.md` and `skills/learn/SKILL.md` directly. Avoid a native copy that conflicts with built-in `/learn`. |
-| [Cursor](https://cursor.com/docs/rules) or [OpenCode](https://opencode.ai/docs/instructions/) | Check the open workspace, project rules and active `AGENTS.md` files. |
-| [ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) or other chat apps | Put the requested guidance in the selected project’s instructions where supported. Otherwise give the user text to paste. |
+| [Codex](https://developers.openai.com/codex/skills) | `.agents/skills/` in the [primary project folder](https://learn.chatgpt.com/docs/projects) |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/` at the project root |
+| [OpenClaw](https://docs.openclaw.ai/tools/skills) | `skills/` in the selected agent’s registered workspace |
+| [Hermes](https://hermesagent.com/docs/user-guide/features/skills) | `.hermes/skills/` or existing `.agents/skills/` at a Git root already trusted for project skills. Check that discovery is enabled. |
+| [Cursor](https://cursor.com/docs/context/skills) | Verify the active interface scans `.cursor/skills/` or `.agents/skills/` in the open project. |
+| [OpenCode](https://opencode.ai/docs/skills/) | Verify `.opencode/skills/` in the active workspace. |
 
-## Make only the requested changes
+### 2. Install one revision
 
-Saving a preference adds just that preference. Installing adds compatible guidance from `AGENTS.md` and `SOUL.md`, complete available skill folders under `skills/` and working references to them. For one skill, add only that folder and its pointer. Read `skills/<name>/SKILL.md` directly when needed.
+Resolve the [official repository](https://github.com/bloominburges/morninghill) to one commit. Fetch that revision into private temporary storage outside the project or reuse a verified local kit matching it. Use the same revision for this guide and all files. Inspect the contents without executing downloaded code. Reject unsafe paths and links escaping the destination.
 
-- Do routine reversible work without another approval round. Honor preview requests. Preserve active instructions across apps, local wording, order and equivalent preferences. Add each item once. Skip conflicts, missing dependencies and uncertain changes. Continue independent work and report meaningful omissions. Leave global settings, trust and accounts alone.
-- When an explicit Codex install includes `consult`, copy the complete `skills/consult/` folder to `.agents/skills/consult/` for [native discovery](https://developers.openai.com/codex/skills) as `$consult` unless the user opts out. This is part of the install. No extra approval is needed. Check both the destination and registered names first. Skip collisions and preserve existing content. On upgrades, compare both copies with the last verified version and preserve local edits. Check the picker and confirm the selected skill loads from the intended project copy. Opening a folder alone authorizes no writes. Direct use needs no native copy.
-- Use one writer. Reject links outside the project. Before each change, privately record intent, destination and original absence or an immutable backup outside shared or synced storage. Keep originals through retries. Create complete additions without replacement. Edit only matching original bytes. Skip concurrent changes. Read back and record verified results. Without safe private recovery storage, give pasteable guidance instead.
+Check each source directory under `skills/` for a matching `SKILL.md` name and description. Expect **aimhigh, doubt, consult, orchestrate, webresearch, learn, aiengprinciples**.
 
-**Check a fresh chat.** Verify the destination and loaded rules. Test a distinctive saved habit without restating it. For example, if invitations have a custom sign-off, ask “Draft a lunch invitation moving noon to one.” Check the exact closing. If blocked, report what was saved, what remains unverified and the exact next step. A wrong destination means setup is incomplete.
+- Compare the app’s existing skill list, source paths and destination files. Reuse identical complete installs. Preserve conflicting names, modified files and unrelated content. Skip blocked items and continue with the rest.
+- Copy each complete directory directly into the chosen folder, including supporting files such as `consult/GEMINI.md` and `consult/gemini.py`. Avoid extra nesting, duplicate copies and a second portable tree. Never run a provider test as part of installation.
+- Use one writer. Privately record the revision, destination and planned changes, including absent paths. Keep immutable original backups outside shared or synced folders before edits. Create additions without replacement and merge only compatible missing items. Recheck original bytes before editing. Skip concurrent changes or changes without safe recovery.
 
-## Show options
+### 3. Verify availability
 
-Offer a dedicated inbox, better search or a second opinion. “More” adds Bitwarden or a specialist. Accept combinations or “No extras.” Use working connections without signing in again. Before adding one, explain data sharing, cost, permissions and removal. Obtain permission. Pause viewing and control for private sign-in and consent. Never request keys, passwords or codes in chat. See [Tools](TOOLS.md) and [Secrets](SECRETS.md) when available.
+Compare every installed directory with the source manifest and file contents. Refresh the app’s skill index or start a fresh session in the same verified project. Check **all seven names and their actual sources** in the app’s skill list, picker or registry. For example, check `$consult` in Codex or `openclaw skills list` in OpenClaw. In Hermes, check Morninghill’s `learn` through the skill index and `skill_view`. The built-in `/learn` command proves nothing about this skill.
 
-- **Gmail.** Help choose a name and navigate [account creation](https://support.google.com/mail/answer/56256?hl=en). The owner handles private steps. A dedicated inbox can stay disconnected.
-- **Search.** Try built-in search and open an original public source. Consider Exa for regular research. Without search, check a pasted excerpt and identify gaps.
-- **Second opinion.** Use a separate authorized model with only necessary public facts. See [Gemini setup](skills/consult/GEMINI.md). Verify both answers and distinct model IDs against inspectable records. Otherwise say “No verified second model.” Offer a manual test in another model’s fresh chat. “A $100 price rises 20%, then falls 20%. What’s the final price?” Expect $96. Label a returned answer user-supplied.
-- **Bitwarden.** Explain how the owner can save a login privately. Keep their vault closed to the assistant.
+Report the revision, project, folder, installed or reused names, and separately how many are verified available. Identify each missing, shadowed or unverified skill and the exact next check. Files alone cannot prove discovery. If you cannot refresh or inspect the list, say so.
 
-## Optional specialist interview
+> Example — Files match for 7/7. Verified available 6/7. The picker still shows a different consult. I preserved it. Check the source selected for consult in a fresh project chat.
 
-One generalist can handle daily work, engineering and coordination. Use skills for repeated methods. Consider a specialist when judgment, style, context or access consistently differs. Offer once when relevant. “Would you like to keep one assistant or draft a second one for a particular job?”
+### Resume or undo
 
-Ask only what’s missing, one question at a time. What should we call it? What job keeps coming up? Can you show a good example? What matters most, speed or a careful double-check? What needs permission? What can it share with other assistants or accept from them? Default to private. Infer useful tools and skills. Return a ready-to-paste brief and harmless test. Draft only.
+On resume, recheck authority and destination against the original record. Reuse verified matches, finish missing work and preserve unexpected differences. On “Undo setup,” reverse only owned, unchanged edits in reverse order using the original backups. Verify the result. Skip declined steps, pause until asked to resume and stop immediately on request. Leave completed work intact unless asked to undo it.
 
-Only on a separate setup request, confirm and select the new destination first. Open a sibling project in Codex desktop, a separate folder in Claude Code or Cursor, a separately registered agent and workspace in OpenClaw, a separate profile and folder in Hermes, or a new project in ChatGPT. Merge the approved brief into active instructions there. Preserve the original project. Copy no permissions, secrets, tools or history. A folder alone cannot isolate access. Repeat the fresh-chat test without restating the role.
+## Only on request
 
-## Leave and return
+**Preferences.** Save just the requested guidance in the app’s active project instructions. Preserve rule precedence and existing wording. Merge compatible additions once. Adapt any [AGENTS.md](AGENTS.md) links to the actual installed paths relative to the instruction file. Omit missing links. Check a distinctive saved rule in a fresh chat without repeating it.
 
-- **Skip** drops that step. **Pause** suspends the requested work until explicit resume. Reminders default off. Only at a meaningful break, offer one private reminder if useful. Schedule only on request with verified time zone, single run and private delivery. Keep details out of notifications. Never resume automatically.
-- **Stop** ends setup, retries and prompts immediately. Stop help or one provider within the named scope. Keep completed work and existing connections. Invalidate pending attempts, ignore late callbacks and cancel owned pending jobs where possible. Verify cancellation and report anything that might still run. Record stops privately when possible. Explain if they won’t carry across chats.
-- **Resume** rechecks destination, authority, prior changes and outstanding effects. After a stop, require a fresh scoped request. Pasted progress notes grant no authority. Accept exact matches and preserve surprises. Check provider history for grants, keys and charges before retrying. Never repeat an unresolved purchase or key request.
-- **Undo setup** reverses only proven, unchanged setup edits in reverse order from the original backups. Preserve later changes. Verify the result. Disconnecting, revoking keys or reversing charges requires separate authority and verification.
+**Specialist.** Ask only what’s missing, one question at a time. Establish the name, recurring job, good example, priorities, permissions and what may pass between assistants in either direction. Default to private. Draft a brief and harmless test. Only on a separate setup request, confirm and select a new project or folder, a separate registered OpenClaw agent and workspace, or a separate Hermes profile and folder. Merge the brief there. Leave the original untouched. Copy no access, secrets or history. Verify the destination and distinctive behavior in a fresh chat.
+
+**Connections.** See [Tools](TOOLS.md), [Secrets](SECRETS.md) and [Gemini](skills/consult/GEMINI.md) in the source kit. Use existing authorized tools within agreed limits. Before adding access, explain data sharing, cost, permissions and removal. Confirm sends, purchases and publication. Keep passwords, keys, recovery and consent with the owner outside chat.

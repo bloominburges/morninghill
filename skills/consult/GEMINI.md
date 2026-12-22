@@ -4,7 +4,7 @@ Installing this skill supplies instructions. Access to Gemini and evidence of an
 
 ## Try the skill locally
 
-For project discovery, review the complete `skills/consult/` folder. If wanted, copy it to `.agents/skills/consult/` at the project root after checking for conflicts. Keep [SKILL.md](SKILL.md), [gemini.py](gemini.py) and this guide together. Open a new Codex chat in that project and look for `$consult`. If missing, ask Codex to read `skills/consult/SKILL.md` directly from the kit. See [Codex skill discovery](https://developers.openai.com/codex/skills/).
+Ask your assistant to install Morninghill from https://github.com/bloominburges/morninghill following SETUP.md in your project. Open a new Codex chat in that project and check the skill picker for `$consult`. If it is missing, ask Codex to check the active project, skill location and naming conflicts, then report what it found. Use the dry run below to check which skill and review route are available.
 
 ```text
 $consult use Gemini. Dry run only. Identify the skill file and any available review route without reading credentials or making a request. Show what you would send for this public question. A $100 price rises 20%, then falls 20%. What remains?

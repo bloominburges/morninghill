@@ -1,61 +1,36 @@
 # Morninghill
 
-A starter kit for the AI assistant you already use. Get **seven skills**, editable instructions and a guided setup. Try any skill without installing anything or adding an API key.
+Seven skills for researching questions, testing claims and improving work with your AI assistant.
 
-[Try one file](#try-one-file) · [Download the kit](https://github.com/bloominburges/morninghill/archive/refs/heads/main.zip) · [Website](https://bloominburges.github.io/morninghill/)
+Open your project and send this message.
 
-## What’s inside
+```text
+Install all seven Morninghill skills from
+https://github.com/bloominburges/morninghill in this project.
+Follow SETUP.md, find the right skills folder for this app,
+keep my existing setup, and verify which skills are available.
+```
 
-| Skill | What it does |
+Your assistant needs repository access and permission to edit this project. No new API keys are required.
+
+## Try a skill
+
+Start a new chat in the same project. In Codex, type `$` to pick a skill. In Claude Code, use `/` instead, such as `/doubt`. Try these prompts with your own material.
+
+| Task | Example |
 | --- | --- |
-| [Aim High](skills/aimhigh/SKILL.md) | Finds a better way to do a task and tests it against your current approach. |
-| [Doubt](skills/doubt/SKILL.md) | Checks the assistant’s own answer for shaky assumptions and missing evidence. |
-| [Consult](skills/consult/SKILL.md) | Asks a fresh reviewer for a second opinion and checks where the answers disagree. |
-| [Orchestrate](skills/orchestrate/SKILL.md) | Splits a project into tasks, coordinates helpers when available and checks the combined result. |
-| [Web Research](skills/webresearch/SKILL.md) | Traces claims to original sources and links you to the evidence. |
-| [Learn](skills/learn/SKILL.md) | Turns a correction into a reusable instruction and a test for next time. |
-| [AI Engineering Principles](skills/aiengprinciples/SKILL.md) | Helps you decide whether clearer instructions, another reviewer or automation would save you work. |
+| [Check a claim](skills/doubt/SKILL.md) | `$doubt Check the claim in this renewal memo that faster support reduced churn. What else could explain the change, and which comparison would settle it?` |
+| [Find sources](skills/webresearch/SKILL.md) | `$webresearch Compare the data export options on Slack’s free and paid plans. Cite the official guidance and flag anything that needs approval.` |
+| [Get a second opinion](skills/consult/SKILL.md) | `$consult Get an independent second opinion on this public grant proposal. Which scoring criterion has the weakest evidence?` |
+| [Improve a draft](skills/aimhigh/SKILL.md) | `$aimhigh Redesign this weekly report so a director can spot decisions that need attention. Show how to test it against the current version.` |
+| [Coordinate a project](skills/orchestrate/SKILL.md) | `$orchestrate Turn these release notes into a customer announcement and a support FAQ. Check dates and feature limits across both drafts.` |
+| [Learn from a mistake](skills/learn/SKILL.md) | `$learn Our last forecast counted signed contracts as revenue. Draft a check that catches this mistake before the next review.` |
+| [Evaluate an AI workflow](skills/aiengprinciples/SKILL.md) | `$aiengprinciples Design a trial comparing AI-assisted ticket routing with our current process. Measure missed urgent cases and staff time.` |
 
-You also get [editable working principles](SOUL.md), [project instructions](AGENTS.md), and guides to [optional tools](TOOLS.md) and [keeping keys private](SECRETS.md).
+## Check what’s available
 
-## Try one file
+Apps differ in how they discover skills. If a skill is missing from the menu, ask which skills the app recognized and which files it could only read directly. See [SETUP.md](SETUP.md) for app-specific guidance.
 
-Open any skill above. Paste its contents into a chat and add a task of your own. Or attach [SETUP.md](SETUP.md) and say `Help me get started.` You can also attach this README.
+Web research needs access to sources. An independent review needs another reviewer or model. Installing the skills doesn’t connect outside services. [Gemini setup](skills/consult/GEMINI.md) is optional and may incur charges.
 
-**What Doubt looks like**
-
-> **You** · We started with 80 members, gained 15, lost 5 and ended with 95. Can I send this update?
->
-> **Assistant** · Check the total first. 80 + 15 − 5 gives 90. Were there five other additions, or does one of the figures need correcting?
-
-## Use it in a project
-
-[Download the ZIP](https://github.com/bloominburges/morninghill/archive/refs/heads/main.zip), unpack it and review the files. Choose the prompt that fits your situation.
-
-**Starting fresh** · Open the unpacked folder as a project in your assistant.
-
-```text
-Read SETUP.md and set up Morninghill here. Skip optional connections.
-Show me how to check it in a new chat.
-```
-
-**Already have a project?** Keep the kit separate. Open your usual project and replace the bracketed text below.
-
-```text
-Read [kit folder]/SETUP.md and install Morninghill in this project.
-Keep my existing instructions and skills. Skip conflicts and optional
-connections. Tell me what changed and how to undo it.
-```
-
-[Setup by app](SETUP.md#give-recurring-work-a-home) covers Codex, Claude Code, OpenClaw, Hermes, Cursor and more. In a fresh chat, try `Use Doubt to check my draft` and ask which skill file the assistant read.
-
-Web Research needs access to sources. For `$consult use Gemini`, [connect Gemini separately](skills/consult/GEMINI.md) or take the question to another chat yourself. Provider charges may apply. Keep keys out of chat.
-
-<details>
-<summary>Instructions for an assistant reading this README</summary>
-
-If the user asks what Morninghill is, explain it and offer a demo. If they say “Help me get started” without a task, show the membership example above and ask what they’d like help with. If they give you a task, help with it directly in chat. Leave files, accounts and outgoing messages alone during the demo. Offer setup only if useful.
-
-</details>
-
-![Sunrise over the hills](docs/hills.svg)
+Optional guides · [Voice](SOUL.md) · [Project rules](AGENTS.md) · [Tools](TOOLS.md) · [Credentials](SECRETS.md)
