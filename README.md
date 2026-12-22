@@ -1,53 +1,61 @@
-![Morninghill](docs/hills.svg)
-
 # Morninghill
 
-Seven small guides for the AI assistant you already use. Catch a shaky claim, get a second opinion or turn a correction into a habit.
+A starter kit for the AI assistant you already use. Get **seven skills**, editable instructions and a guided setup. Try any skill without installing anything or adding an API key.
 
-[Visit Morninghill](https://bloominburges.github.io/morninghill/) · [Download the ZIP](https://github.com/bloominburges/morninghill/archive/refs/heads/main.zip) · [Read the setup guide](SETUP.md)
+[Try one file](#try-one-file) · [Download the kit](https://github.com/bloominburges/morninghill/archive/refs/heads/main.zip) · [Website](https://bloominburges.github.io/morninghill/)
 
-## Try it in one message
+## What’s inside
 
-Attach this README or [SETUP.md](SETUP.md) to a chat and type **“Help me get started.”** Add a task if you have one. You can try this without installing anything or getting an API key.
-
-> Help me get started. Write a family text. Supper moved from five to six, same hall. We need chairs. I’d rather get texts than calls.
-
-Here’s a draft you could send.
-
-> Supper’s at 6 instead of 5, same hall. If you can bring chairs, please text back with how many. No need to call!
-
-**For the assistant reading this file** · If the person includes a task, help with it straight away in chat. Leave files, accounts and outgoing messages alone during the demo. If they ask what Morninghill is, explain it and offer a demo. If they say “Help me get started” without a task, give this example in your first reply, even if this is the only file you have.
-
-> I can help right here. Here’s how I’d check a club update before you send it.
->
-> You started with 80 members, welcomed 15 and lost 5. That makes 90, five short of the reported 95. Were there five more additions, or does a figure need correcting?
->
-> What would you like help with? Try pasting a draft.
-
-## Keep it in a project
-
-Download the ZIP, unzip it and review the files before opening the folder. Use an assistant that can edit project files.
-
-**Fresh start** · Open the extracted folder containing `SETUP.md` as your project.
-
-> Read SETUP.md and set up Morninghill in this project. Skip optional connections. Show me how to check it in a new chat.
-
-**Existing project** · Keep the extracted kit separate. Open your usual project and replace the bracketed text with the kit’s location.
-
-> Read [kit folder]/SETUP.md. Install Morninghill in my current project. Preserve my instructions and preferences. Skip conflicts and optional connections. Tell me what changed and how to undo it.
-
-In a new chat in that project, try a prompt below. Ask which skill file the assistant used. If it can’t find the skill, attach the linked file directly.
-
-## Seven skills to try
-
-| Skill | Copy into chat |
+| Skill | What it does |
 | --- | --- |
-| [doubt](skills/doubt/SKILL.md) | `$doubt Sales rose after our redesign. Can we say it caused the increase?` |
-| [aimhigh](skills/aimhigh/SKILL.md) | `$aimhigh We assign volunteers by group text. Find a better way and a fair test.` |
-| [consult](skills/consult/SKILL.md) | `$consult Use Gemini for an independent check. A $100 price rises 20% then drops 20%. What’s the final price?` |
-| [orchestrate](skills/orchestrate/SKILL.md) | `$orchestrate Plan a one-hour workshop with two talks and questions. Check the invitation against the agenda.` |
-| [learn](skills/learn/SKILL.md) | `$learn We counted replies as people. Draft a check for next time without saving it.` |
-| [webresearch](skills/webresearch/SKILL.md) | `$webresearch Can I take a folding bike on the London Underground? Link the official rule.` |
-| [aiengprinciples](skills/aiengprinciples/SKILL.md) | `$aiengprinciples How could we test whether a second AI reviewer improves our release notes?` |
+| [Aim High](skills/aimhigh/SKILL.md) | Finds a better way to do a task and tests it against your current approach. |
+| [Doubt](skills/doubt/SKILL.md) | Checks the assistant’s own answer for shaky assumptions and missing evidence. |
+| [Consult](skills/consult/SKILL.md) | Asks a fresh reviewer for a second opinion and checks where the answers disagree. |
+| [Orchestrate](skills/orchestrate/SKILL.md) | Splits a project into tasks, coordinates helpers when available and checks the combined result. |
+| [Web Research](skills/webresearch/SKILL.md) | Traces claims to original sources and links you to the evidence. |
+| [Learn](skills/learn/SKILL.md) | Turns a correction into a reusable instruction and a test for next time. |
+| [AI Engineering Principles](skills/aiengprinciples/SKILL.md) | Helps you decide whether clearer instructions, another reviewer or automation would save you work. |
 
-The `$` names are shorthand. If your app doesn’t recognize them, ask it to read the skill by name. Web research needs access to sources. For a second opinion, use an authorized connection or paste the question into a separate chat yourself. [Gemini setup is optional](skills/consult/GEMINI.md). Provider charges may apply. Keep keys out of chat.
+You also get [editable working principles](SOUL.md), [project instructions](AGENTS.md), and guides to [optional tools](TOOLS.md) and [keeping keys private](SECRETS.md).
+
+## Try one file
+
+Open any skill above. Paste its contents into a chat and add a task of your own. Or attach [SETUP.md](SETUP.md) and say `Help me get started.` You can also attach this README.
+
+**What Doubt looks like**
+
+> **You** · We started with 80 members, gained 15, lost 5 and ended with 95. Can I send this update?
+>
+> **Assistant** · Check the total first. 80 + 15 − 5 gives 90. Were there five other additions, or does one of the figures need correcting?
+
+## Use it in a project
+
+[Download the ZIP](https://github.com/bloominburges/morninghill/archive/refs/heads/main.zip), unpack it and review the files. Choose the prompt that fits your situation.
+
+**Starting fresh** · Open the unpacked folder as a project in your assistant.
+
+```text
+Read SETUP.md and set up Morninghill here. Skip optional connections.
+Show me how to check it in a new chat.
+```
+
+**Already have a project?** Keep the kit separate. Open your usual project and replace the bracketed text below.
+
+```text
+Read [kit folder]/SETUP.md and install Morninghill in this project.
+Keep my existing instructions and skills. Skip conflicts and optional
+connections. Tell me what changed and how to undo it.
+```
+
+[Setup by app](SETUP.md#give-recurring-work-a-home) covers Codex, Claude Code, OpenClaw, Hermes, Cursor and more. In a fresh chat, try `Use Doubt to check my draft` and ask which skill file the assistant read.
+
+Web Research needs access to sources. For `$consult use Gemini`, [connect Gemini separately](skills/consult/GEMINI.md) or take the question to another chat yourself. Provider charges may apply. Keep keys out of chat.
+
+<details>
+<summary>Instructions for an assistant reading this README</summary>
+
+If the user asks what Morninghill is, explain it and offer a demo. If they say “Help me get started” without a task, show the membership example above and ask what they’d like help with. If they give you a task, help with it directly in chat. Leave files, accounts and outgoing messages alone during the demo. Offer setup only if useful.
+
+</details>
+
+![Sunrise over the hills](docs/hills.svg)
